@@ -1,0 +1,18 @@
+{
+  "$schema": "https://pi.dev/schemas/settings.schema.json",
+  "defaultProvider": "openai-codex",
+  "defaultModel": "gpt-6.2-sol",
+  "lastChangelogVersion": "1.7.0",
+  "defaultTools": [
+    "-grep"
+  ],
+  "packages": [
+    "git:github.com/nicobailon/pi-web-access@896d75bec55e316726db287a870eb166c4e3f40c",
+    "git:github.com/ferologics/pi-notify@fa156fec70bee0f11fe3a407d5183ee98b56b783",
+    "git:github.com/nicobailon/pi-subagents@f8248a7d0851df3dec8313764bd0be89d261003d"
+  ],
+  "extensionChangelogVersions": {
+    "{\"source\":\"git:github.com/nicobailon/pi-web-access@896d75bec55e316726db287a870eb166c4e3f40c\",\"scope\":\"user\"}": "0.48.0",
+    "{\"source\":\"git:github.com/nicobailon/pi-subagents@f8248a7d0851df3dec8313764bd0be89d261003d\",\"scope\":\"user\"}": "0.90.0"
+  }
+}

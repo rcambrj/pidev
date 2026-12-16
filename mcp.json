@@ -1,0 +1,10 @@
+{
+  "$schema": "https://pi.dev/schemas/mcp.schema.json",
+  "mcpServers": {
+    "solidcraft": {
+      "command": "/Applications/SolidCraft.app/Contents/MacOS/solidcraft-cli",
+      "args": ["mcp", "--connect", "127.0.0.1:7878"],
+      "exposure": "direct"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+# Pi writes private state alongside the versioned config. Only allow known files.
+/*
+!/.gitignore
+!/AGENTS.md
+!/README.md
+!/settings.json
+!/models.json
+!/mcp.json
+!/web-search.json
+!/extensions/
+/extensions/*
+!/extensions/plan-mode.ts
+!/extensions/context-threshold.ts
+!/prompts/
+/prompts/*
+!/prompts/refresh.md
