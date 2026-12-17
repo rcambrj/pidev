@@ -22,6 +22,16 @@
       "nixd": { "command": "nixd", "args": [] }
     }
   },
+  "subagents": {
+    "agentOverridesByProvider": {
+      "openai-codex": {
+        "scout": { "model": "openai-codex/gpt-6-luna", "thinking": "low" }
+      },
+      "qwen-token-plan-individual": {
+        "scout": { "model": "qwen-token-plan-individual/qwen3.8-flash", "thinking": "off" }
+      }
+    }
+  },
   "formatter": { "hookMode": "disabled" },
   "analyzer": { "hookMode": "disabled" },
   "extensionChangelogVersions": {
