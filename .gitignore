@@ -9,9 +9,12 @@
 !/web-search.json
 !/extensions/
 /extensions/*
-!/extensions/plan-mode.ts
 !/extensions/context-threshold.ts
 !/extensions/subagent-notifications.ts
+!/extensions/plan-mcp-readonly.ts
+!/permission-mode/
+/permission-mode/*
+!/permission-mode/permission-mode.json
 !/prompts/
 /prompts/*
 !/prompts/refresh.md

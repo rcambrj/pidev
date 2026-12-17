@@ -7,6 +7,12 @@ Symlink `~/.pi/agent` to this directory. Pi writes credentials, sessions, and pa
 Pin extensions with a commit hash like `git:github.com/foo/bar@abc123`
 Do not create or copy extension code locally unless necessary.
 
+## Permission modes
+
+Use `/perm plan` for planning, `/perm build` for edits, and `/sandbox` to check whether Bash is sandboxed. Fresh sessions start in Plan mode unless overridden, and `Alt+M` cycles between Plan and Build. Plan mode allows Markdown edits and can ask for approval to run outside the sandbox.
+
+In Plan mode, direct MCP tools run without approval only if their server marks them read-only and not destructive. `permission-mode/permission-mode.json` lets MCP calls through the package's approval layer; `extensions/plan-mcp-readonly.ts` enforces the annotation check. Keep these files together: disabling the companion without removing the wildcard rule leaves MCP calls unrestricted in Plan mode.
+
 ## Compaction
 
 In the TUI, `extensions/context-threshold.ts` requests compaction after a successful response settles at or above 128,000 context tokens. Pi’s native compaction still runs normally, including for smaller models. The extension respects Pi’s auto-compaction setting and does not change model limits.

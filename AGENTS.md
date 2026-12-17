@@ -21,6 +21,7 @@
 * NEVER add packages to a Nix profile (e.g. `nix profile add`, `nix profile install`, or `nix-env -i`)
 * If the current environment must change, use the project's dev shell. If there is no dev shell, consult the user before making any environment changes
 * Stage new files if they will be loaded by Nix from a Git working tree
+* In Plan mode, put the subcommand immediately after `git`; use `git status --short`, not `git -C . status --short`.
 * NEVER put parameters between `kubectl` and `get`; use `kubectl get -n foo`
 
 ## Searching files and GitHub repositories
