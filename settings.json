@@ -9,8 +9,21 @@
   "packages": [
     "git:github.com/nicobailon/pi-web-access@896d75bec55e316726db287a870eb166c4e3f40c",
     "git:github.com/ferologics/pi-notify@fa156fec70bee0f11fe3a407d5183ee98b56b783",
-    "git:github.com/nicobailon/pi-subagents@f8248a7d0851df3dec8313764bd0be89d261003d"
+    "git:github.com/nicobailon/pi-subagents@f8248a7d0851df3dec8313764bd0be89d261003d",
+    {
+      "source": "git:github.com/trotsky1997/pi-lsp-extension@39d56f0cdaf4b5e77ee038f0670de14cd19e228d",
+      "extensions": ["+lsp.ts", "+lsp-tool.ts"],
+      "skills": []
+    }
   ],
+  "lsp": {
+    "hookMode": "disabled",
+    "servers": {
+      "nixd": { "command": "nixd", "args": [] }
+    }
+  },
+  "formatter": { "hookMode": "disabled" },
+  "analyzer": { "hookMode": "disabled" },
   "extensionChangelogVersions": {
     "{\"source\":\"git:github.com/nicobailon/pi-web-access@896d75bec55e316726db287a870eb166c4e3f40c\",\"scope\":\"user\"}": "0.48.0",
     "{\"source\":\"git:github.com/nicobailon/pi-subagents@f8248a7d0851df3dec8313764bd0be89d261003d\",\"scope\":\"user\"}": "0.90.0"
