@@ -23,12 +23,25 @@ export default async function (pi: ExtensionAPI) {
 		...pi,
 		getFlag: (name) => (name === "plan" && interactive ? true : pi.getFlag(name)),
 		appendEntry: (type, data) => {
-			// Also follows changes made by the shortcut and “Execute the plan”.
+			// Also follows mode changes made by the shortcut.
 			if (type === "plan-mode") {
 				const enabled = (data as { enabled?: boolean } | undefined)?.enabled;
 				if (typeof enabled === "boolean") planning = enabled;
 			}
 			return pi.appendEntry(type, data);
+		},
+		on: (event, handler) => {
+			if (event !== "agent_end") return pi.on(event, handler);
+			return pi.on(event, (event, ctx) => handler(event, {
+				...ctx,
+				ui: {
+					...ctx.ui,
+					// Let the bundled handler save its todos without showing the menu.
+					select: async (title, ...args) => title === "Plan mode - what next?"
+						? undefined
+						: ctx.ui.select(title, ...args),
+				},
+			}));
 		},
 		registerCommand: (name, options) => {
 			if (name !== "plan") return pi.registerCommand(name, options);
