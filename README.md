@@ -13,4 +13,6 @@ In the TUI, `extensions/context-threshold.ts` requests compaction after a succes
 
 ## Notifications
 
+`extensions/subagent-notifications.ts` silences `pi-notify` banners for turns started by a background subagent or workflow completion. Results still reach the main session, and turns with user input still notify as usual.
+
 In iTerm2, open **Settings → Profiles → Terminal** and enable **Notification Center alerts**. Under **Filter Alerts**, enable terminal-generated alerts and **Suppress alerts from active session**. This silences the focused Pi session but still allows banners from background tabs. For silent banners, select **Banners** and disable sounds for iTerm2 in **System Settings → Notifications**.

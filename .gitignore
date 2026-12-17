@@ -11,6 +11,7 @@
 /extensions/*
 !/extensions/plan-mode.ts
 !/extensions/context-threshold.ts
+!/extensions/subagent-notifications.ts
 !/prompts/
 /prompts/*
 !/prompts/refresh.md
