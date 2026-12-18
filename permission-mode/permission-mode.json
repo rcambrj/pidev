@@ -3,12 +3,16 @@
   "cycleOrder": ["plan", "build"],
   "modes": {
     "plan": {
+      "systemPrompt": "Plan without modifying files. Present the plan as a Markdown reply in this session, then wait for the user to switch to Build mode before implementing it.",
+      "hideTools": ["write", "edit", "show_plan"],
       "sandbox": {
         "network": {},
         "insideRoots": ["/nix/store"],
         "denyWrite": ["/nix/store"]
       },
       "permission": {
+        "write": "deny",
+        "edit": "deny",
         "tool": {
           "*": "ask",
           "mcp__*": "allow",

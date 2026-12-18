@@ -9,7 +9,7 @@ Do not create or copy extension code locally unless necessary.
 
 ## Permission modes
 
-Use `/perm plan` for planning, `/perm build` for edits, and `/sandbox` to check whether Bash is sandboxed. Fresh sessions start in Plan mode unless overridden, and `Alt+M` cycles between Plan and Build. Plan mode allows Markdown edits and can ask for approval to run outside the sandbox.
+Use `/perm plan` for planning, `/perm build` for edits, and `/sandbox` to check whether Bash is sandboxed. Fresh sessions start in Plan mode unless overridden, and `Alt+M` cycles between Plan and Build. Plan mode blocks file edits and presents plans directly in the session. Switch to Build and ask Pi to implement the plan when you’re ready. Plan mode can still ask for approval to run outside the sandbox.
 
 In Plan mode, direct MCP tools run without approval only if their server marks them read-only and not destructive. `permission-mode/permission-mode.json` lets MCP calls through the package's approval layer; `extensions/plan-mcp-readonly.ts` enforces the annotation check. Keep these files together: disabling the companion without removing the wildcard rule leaves MCP calls unrestricted in Plan mode.
 
