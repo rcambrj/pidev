@@ -13,6 +13,8 @@ Use `/perm plan` for planning, `/perm build` for edits, and `/sandbox` to check 
 
 In Plan mode, direct MCP tools run without approval only if their server marks them read-only and not destructive. `permission-mode/permission-mode.json` lets MCP calls through the package's approval layer; `extensions/plan-mcp-readonly.ts` enforces the annotation check. Keep these files together: disabling the companion without removing the wildcard rule leaves MCP calls unrestricted in Plan mode.
 
+`read_current_session` reads the active Pi transcript without approval, even when it is outside the working directory. It does not open other sessions or grant access to the session directory.
+
 ## Compaction
 
 In the TUI, `extensions/context-threshold.ts` requests compaction after a successful response settles at or above 128,000 context tokens. Pi’s native compaction still runs normally, including for smaller models. The extension respects Pi’s auto-compaction setting and does not change model limits.

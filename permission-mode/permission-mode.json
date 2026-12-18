@@ -4,18 +4,26 @@
   "modes": {
     "plan": {
       "sandbox": {
-        "network": {}
+        "network": {},
+        "insideRoots": ["/nix/store"],
+        "denyWrite": ["/nix/store"]
       },
       "permission": {
         "tool": {
           "*": "ask",
-          "mcp__*": "allow"
+          "mcp__*": "allow",
+          "web_enable": "allow",
+          "subagents_enable": "allow",
+          "subagent": "allow",
+          "read_current_session": "allow"
         }
       }
     },
     "build": {
       "sandbox": {
-        "network": {}
+        "network": {},
+        "insideRoots": ["/nix/store"],
+        "denyWrite": ["/nix/store"]
       }
     }
   }
