@@ -12,6 +12,8 @@
 !/extensions/context-threshold.ts
 !/extensions/subagent-notifications.ts
 !/extensions/plan-mcp-readonly.ts
+!/extensions/filter-sandbox-noise.ts
+!/extensions/read-current-session.ts
 !/permission-mode/
 /permission-mode/*
 !/permission-mode/permission-mode.json
