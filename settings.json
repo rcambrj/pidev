@@ -18,7 +18,8 @@
       ],
       "skills": []
     },
-    "git:github.com/wynainfo/pi-permission-modes@652902a86525c4ef513fea740889e4ab9e559dbb"
+    "git:github.com/wynainfo/pi-permission-modes@652902a86525c4ef513fea740889e4ab9e559dbb",
+    "git:github.com/patlux/pi-chatgpt-limit@450d931b8f6c468c7772271336d68d2b1923dc2a"
   ],
   "lsp": {
     "hookMode": "disabled",
