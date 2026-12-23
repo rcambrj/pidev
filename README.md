@@ -7,6 +7,8 @@ Symlink `~/.pi/agent` to this directory. Pi writes credentials, sessions, and pa
 Pin extensions with a commit hash like `git:github.com/foo/bar@abc123`
 Do not create or copy extension code locally unless necessary.
 
+`extensions/chatgpt-limit-footer.js` loads the pinned Codex usage extension and restores Pi’s extension statuses in its custom footer. Keep the package’s direct extension loading disabled in `settings.json` to avoid loading it twice.
+
 ## Permission modes
 
 Use `/perm plan` for planning, `/perm build` for edits, and `/sandbox` to check whether Bash is sandboxed. Fresh sessions start in Plan mode unless overridden, and `Alt+M` cycles between Plan and Build. Plan mode blocks file edits and presents plans directly in the session. Switch to Build and ask Pi to implement the plan when you’re ready. Plan mode can still ask for approval to run outside the sandbox.

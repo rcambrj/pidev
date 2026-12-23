@@ -14,6 +14,7 @@
 !/extensions/plan-mcp-readonly.ts
 !/extensions/filter-sandbox-noise.ts
 !/extensions/read-current-session.ts
+!/extensions/chatgpt-limit-footer.js
 !/permission-mode/
 /permission-mode/*
 !/permission-mode/permission-mode.json
