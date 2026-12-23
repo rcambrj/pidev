@@ -13,10 +13,14 @@
       "permission": {
         "write": "deny",
         "edit": "deny",
+        "web_search": "allow",
         "tool": {
           "*": "ask",
           "mcp__*": "allow",
           "web_enable": "allow",
+          "source_check": "allow",
+          "fetch_content": "allow",
+          "get_search_content": "allow",
           "subagents_enable": "allow",
           "subagent": "allow",
           "read_current_session": "allow"
