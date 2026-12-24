@@ -17,7 +17,7 @@
 * Regenerate the lockfile after changing dependency declarations
 * NEVER run `cd` unnecessarily to the current working directory
 * Use raw.githubusercontent.com links when retrieving GitHub source files
-* Use subagents for independent research and review when available; keep planning and orchestration in the main agent
+* Aggressively use subagents to save context; keep planning and orchestration in the main agent
 * NEVER add packages to a Nix profile (e.g. `nix profile add`, `nix profile install`, or `nix-env -i`)
 * If the current environment must change, use the project's dev shell. If there is no dev shell, consult the user before making any environment changes
 * Stage new files if they will be loaded by Nix from a Git working tree
