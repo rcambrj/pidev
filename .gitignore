@@ -11,6 +11,9 @@
 /extensions/*
 !/extensions/context-threshold.ts
 !/extensions/subagent-notifications.ts
+!/extensions/subagent/
+/extensions/subagent/*
+!/extensions/subagent/config.json
 !/extensions/plan-mcp-readonly.ts
 !/extensions/filter-sandbox-noise.ts
 !/extensions/read-current-session.ts
